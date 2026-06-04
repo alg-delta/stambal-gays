@@ -1,0 +1,77 @@
+body {
+background-color:mediumpurple;
+}
+
+.header {
+	display: flex; /*в рядок */
+	align-items: center;
+}
+
+.menu {
+	display:flex;
+	padding:0;
+	margin:0;
+	list-style:none;
+	font-family:verdana;
+}
+.logo {
+	margin-right:40px;
+}
+
+
+.menu-btn {
+	display:block;
+	padding-left:40px;
+	padding-right:40px;
+	color:gold;
+	font-size:25px;
+	text-decoration:none;
+}	
+.menu-btn:hover{	
+    color:royalblue;
+transform:scale(1.2);
+}	
+
+/* головна сторінка */
+.picture{
+	float:right;
+}	
+
+.tovars {	
+	text-align:center;
+}
+.shop {	
+	list-style: none;
+}	
+.tovars-title{
+color: red;
+font-size: 40px;
+font-style: italic;
+}
+	
+.robot {	
+transition: all 0.5s;
+}
+	
+.robot:hover {
+	transform:rotate(2turn);
+}
+
+.title {
+	font-size:50px;
+	color:gold;
+}
+
+.subtitle {
+	font-size:50px;
+	color:gold;
+}
+	
+	
+	
+	
+	
+	
+	
+	
+	
